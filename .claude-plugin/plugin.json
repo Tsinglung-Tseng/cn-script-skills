@@ -1,0 +1,20 @@
+{
+  "name": "cn-script-skills",
+  "version": "0.1.0",
+  "description": "中文社媒文案生成 skill 集合：抖音口播批量生成、生命科学科普、大健康短视频、跨平台科普仿写。",
+  "author": {
+    "name": "Tsinglung Tseng",
+    "email": "tsinglung.tseng@gmail.com",
+    "url": "https://github.com/Tsinglung-Tseng"
+  },
+  "homepage": "https://github.com/Tsinglung-Tseng/cn-script-skills",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "douyin",
+    "xiaohongshu",
+    "wechat",
+    "chinese-content",
+    "script-writing",
+    "claude-skill"
+  ]
+}
